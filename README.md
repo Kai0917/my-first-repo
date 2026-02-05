@@ -1,2 +1,2 @@
 # my-first-repo
-Hello GitHub! This is my first update.
+Hello GitHub! This is my second update.
